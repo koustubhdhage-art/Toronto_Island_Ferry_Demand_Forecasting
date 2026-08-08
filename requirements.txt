@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+statsmodels>=0.14
+plotly>=5.20
+streamlit>=1.32
+xgboost>=2.0
